@@ -40,7 +40,7 @@ I am an **Electrical and Computer Engineering (ECE)** undergraduate student at t
 - **[Handwritten Digit Recognition (MNIST)](https://github.com/ChristosPaterakisntua/digit-recogniser-mnist) (`Python` · `PyTorch` & `Scikit-Learn`):** Comparative study benchmarking a custom PyTorch neural network against classical machine learning classifiers on the MNIST dataset.
 
 #### C++ & Algorithms
-- **[Truss Solver](https://github.com/ChristosPaterakisntua/truss-solver) (`C++`):** Structural mechanics solver implementing numerical methods for 2D/3D truss analysis.
+- **[Truss Solver](https://github.com/ChristosPaterakisntua/truss-solver) (`C++`):** Structural mechanics solver implementing numerical methods for 2D truss analysis.
 - **Algorithms & Data Structures (`C++`):** Implementations and complexity analysis of classic algorithmic problems ([NeetCode](https://github.com/ChristosPaterakisntua/neetcode-submissions) & university problem sets).
 
 ---
